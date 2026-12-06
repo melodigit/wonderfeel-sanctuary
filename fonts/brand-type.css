@@ -18,3 +18,7 @@ h1,h2,h3,h4{font-family:var(--display);font-weight:700;letter-spacing:-.005em!im
 .it,p,dd,.lead,.wsub,.hero-sub,.tagline{font-style:normal}
 .mtext,.teaser p,.fnote,footer .fl,.sendrow,.landhead .it,.vwf p,.wsub,.whero .wsub,.hero-sub,.tagline,.clubhero .lead,.ln .d,.pc dd.g,.hcard p.none,.note form,.fdone p,.mstory,.mtag,.vstory,.tnote{font-family:var(--serif)!important;font-weight:400;font-style:normal!important}
 h1 em,h2 em,h3 em,h1 .it,h2 .it,h3 .it,.health h2 .h12{font-family:var(--display)!important;font-style:italic!important;font-weight:700!important;letter-spacing:0!important}
+/* Page headlines: calmer, more premium sizes (Dec 2026) */
+.hero h1,.hhero h1,.whero h1,.vhero h1,.mhero h1,.clubhero h1{font-size:clamp(36px,4.4vw,64px)!important;line-height:1.06!important;margin-bottom:18px!important;max-width:20ch!important}
+.hhero h1,.hero:not(.vhero):not(.mhero):not(.clubhero) h1.big{font-size:clamp(40px,5vw,72px)!important}
+.hero .sub,.whero .wsub,.clubhero .lead,.hero-sub,.tagline{font-size:clamp(16px,1.35vw,19px)!important;line-height:1.5!important}
