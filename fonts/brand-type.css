@@ -1,0 +1,20 @@
+/* Wonderfeel brand typography (Brand Guidelines 2024)
+   Wonderfeel DIN Bold / Bold Italic: headlines, subheads, lead copy, CTA buttons, navigation.
+   Poppins Regular: body copy, long paragraphs, captions, footer.
+   Barlow (a free DIN-style face) stands in until the Wonderfeel DIN files are added here as
+   WonderfeelDIN-Bold.woff2 and WonderfeelDIN-BoldItalic.woff2; they load first when present. */
+@font-face{font-family:"Wonderfeel DIN";font-style:normal;font-weight:400 900;font-display:swap;src:url(WonderfeelDIN-Bold.woff2) format("woff2")}
+@font-face{font-family:"Wonderfeel DIN";font-style:italic;font-weight:400 900;font-display:swap;src:url(WonderfeelDIN-BoldItalic.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:700 900;font-display:swap;src:url(barlow-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:italic;font-weight:400 900;font-display:swap;src:url(barlow-latin-700-italic.woff2) format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url(poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url(poppins-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600 900;font-display:swap;src:url(poppins-latin-600-normal.woff2) format("woff2")}
+:root{--display:"Wonderfeel DIN","Barlow","DIN Next","DIN Alternate","Helvetica Neue",Arial,sans-serif;--serif:"Poppins","Helvetica Neue",Arial,sans-serif}
+body,p,li,dd,dt,small,label,input,textarea,select{font-family:var(--serif)}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;letter-spacing:-.005em!important}
+.eyebrow,.kicker,.mkick,.hero-eyebrow,.nav a,.wnav a,.whome,.home,.ln b,button,.btn,.cta{font-family:var(--display);font-weight:700}
+.it,p,dd,.lead,.wsub,.hero-sub,.tagline{font-style:normal}
+.mtext,.teaser p,.fnote,footer .fl,.sendrow,.landhead .it,.vwf p,.wsub,.whero .wsub,.hero-sub,.tagline,.clubhero .lead,.ln .d,.pc dd.g,.hcard p.none,.note form,.fdone p,.mstory,.mtag{font-family:var(--serif)!important;font-weight:400;font-style:normal!important}
+h1 em,h2 em,h3 em,h1 .it,h2 .it,h3 .it,.health h2 .h12{font-family:var(--display)!important;font-style:italic!important;font-weight:700!important;letter-spacing:0!important}
