@@ -22,3 +22,5 @@ h1 em,h2 em,h3 em,h1 .it,h2 .it,h3 .it,.health h2 .h12{font-family:var(--display
 .hero h1,.hhero h1,.whero h1,.vhero h1,.mhero h1,.clubhero h1{font-size:clamp(36px,4.4vw,64px)!important;line-height:1.06!important;margin-bottom:18px!important;max-width:20ch!important}
 .hhero h1,.hero:not(.vhero):not(.mhero):not(.clubhero) h1.big{font-size:clamp(40px,5vw,72px)!important}
 .hero .sub,.whero .wsub,.clubhero .lead,.hero-sub,.tagline{font-size:clamp(16px,1.35vw,19px)!important;line-height:1.5!important}
+/* Hero: label, headline and subline sit close together */
+html body .hero h1,html body .whero h1,html body .clubhero h1{margin:8px 0 10px!important}
